@@ -1,4 +1,4 @@
-# MVP List
+# Features
 
 Median is a Medium application clone that allows users and various publications to publish their own stories. Whether amateur or professional, short or extended, Median is the perfect hub for any form of social journalism.
 
