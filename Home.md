@@ -4,8 +4,8 @@ Welcome to the Median wiki!
 
 [Median Live](https://github.com/bryandevelops/Median)
 
-* MVP List
-* DB Schema
-* Sample State
-* Frontend Routes and Components
-* Backend Routes
+* [MVP List](https://github.com/bryandevelops/Median/wiki/MVP-List)
+* [DB Schema](https://github.com/bryandevelops/Median/wiki/DB-Schema)
+* [Sample State](https://github.com/bryandevelops/Median/wiki/Sample-State)
+* [Frontend Routes and Components](https://github.com/bryandevelops/Median/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/bryandevelops/Median/wiki/Backend-Routes)
