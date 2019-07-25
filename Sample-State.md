@@ -127,3 +127,6 @@
 </pre>
 
 # Additional Questions / Concerns
+* Do I need to keep track of loading UI state for my app? Do I need to keep track of any UI state in general?
+* Is this overkill? Keeping track of `authoredStories: []`, `authoredResponses: []`, `followers: []`, `following: []` and `clappedStories: []` for every User. Should I track a couple of things instead of all for each User? Will it even be necessary? If so, why is that again? Personally, I feel like I could probably refactor and get rid of the `follows` and `claps` portion of my sample state since I organized the information into arrays for each user, but I like being explicit. Would it be okay to leave it?
+* Are there any 'automatic' errors anymore that come from an errors array or do we have to be explicit about every single one from now on when working with React-Redux?
