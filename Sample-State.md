@@ -1,5 +1,5 @@
 # Sample State
-```
+<pre>
 {
   entities: {
     users: {
@@ -124,3 +124,6 @@
     currentUserId: 1
   }
 }
+</pre>
+
+# Additional Questions / Concerns
