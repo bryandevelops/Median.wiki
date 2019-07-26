@@ -1,4 +1,4 @@
-# Component Structure
+# Component Heirarchy
 
 * `Root`
   * `App`
