@@ -26,3 +26,11 @@
   * Update an existing story based on story id
 * `"DELETE"   /api/stories/:id   API::StoriesController#destroy`
   * Remove a story based on story id
+
+`Responses`
+* `"POST"   /api/stories/:story_id/responses   API::ResponsesController#create`
+  * Create new response for a specific story
+* `"PATCH"   /api/stories/:story_id/responses   API::ResponsesController#update`
+  * Update an existing response left under a specific story
+* `"DELETE"   /api/stories/:story_id/responses   API::ResponsesController#destroy`
+  * Delete an existing response left under a specific story
