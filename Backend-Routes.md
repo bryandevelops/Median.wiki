@@ -35,14 +35,14 @@
 * `"DELETE"   /api/stories/:story_id/responses   API::ResponsesController#destroy`
   * Delete an existing response left under a specific story
 
-### `Claps`
-* `"POST"   /api/stories/:story_id/claps`
-  * Clap for a specific story
-* `"DELETE"   /api/claps/:id`
-  * Remove a specific clap based on the claps id
-
 ### `Follows`
 * `"POST"   /api/users/:user_id/follows`
   * Follow a specific user
 * `"DELETE"   /api/follows/:id`
   * Unfollow a specific user based on the follows id
+
+### `Claps`
+* `"POST"   /api/stories/:story_id/claps`
+  * Clap for a specific story
+* `"DELETE"   /api/claps/:id`
+  * Remove a specific clap based on the claps id
