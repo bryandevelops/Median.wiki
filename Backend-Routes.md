@@ -1,21 +1,21 @@
 # Backend Routes
-### HTML
+## HTML
 
 * `"GET"   /   StaticPagesController#root`
 
-### API Endpoints
+## API Endpoints
 
-`Users`
+### `Users`
 * `"POST"   /api/users   API::UsersController#new`
   * Sign-up
 
-`Session`
+### `Session`
 * `"POST"   /api/session   API::SessionsController#create`
   * Log-in
 * `"DELETE"   /api/session   API::SessionsController#destroy`
   * Log-out
 
-`Stories`
+### `Stories`
 * `"GET"   /api/stories   API::StoriesController#index`
   * Retrieve all stories
 * `"GET"   /api/stories/:id   API::StoriesController#show`
@@ -27,7 +27,7 @@
 * `"DELETE"   /api/stories/:id   API::StoriesController#destroy`
   * Remove a story based on story id
 
-`Responses`
+### `Responses`
 * `"POST"   /api/stories/:story_id/responses   API::ResponsesController#create`
   * Create new response for a specific story
 * `"PATCH"   /api/stories/:story_id/responses   API::ResponsesController#update`
