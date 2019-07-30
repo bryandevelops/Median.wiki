@@ -33,7 +33,7 @@ Median is a Medium application clone that allows users and various publications 
 * All signed up users have a feed of all of their published stories
 * Logged in users can follow/unfollow other users and logged in user profile displays a count for all follows
 
-### 7. Likes (1 days)
+### 7. Likes (1 day)
 
 * Logged in users can 'clap' for a story which is an alias for like
 * Logged in users can remove any likes from an already liked story and total likes are public
