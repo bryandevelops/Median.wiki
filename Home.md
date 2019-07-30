@@ -2,7 +2,7 @@ Welcome to the Median wiki!
 
 # Design Documents
 
-[Median Live](https://github.com/bryandevelops/Median)
+[Median Live](https://median-aa.herokuapp.com)
 
 * [MVP List](https://github.com/bryandevelops/Median/wiki/MVP-List)
 * [DB Schema](https://github.com/bryandevelops/Median/wiki/DB-Schema)
